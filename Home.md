@@ -8,9 +8,9 @@
 
 ```docker pull wanzhiguo/ubuntu_snark:suss```
 
-3. Or install all dependencies by yourself:
-* 
-* 
+3. Or install all dependencies by yourself (without download 2GB image):
+* ```sudo apt install python python3 python-pip python3-pip```
+* Install pbc and pip3 install 
 
 ## Windows
 1. Install Docker CE for Windows (Require Windows 10 Pro)
@@ -28,3 +28,8 @@
 2. Pull image from dockerhub: 
 
 ```docker pull wanzhiguo/ubuntu_snark:suss```
+
+# Run docker image:
+1. Check the image: ```docker images```
+2. Run the image in a container with docker: ```docker run -it wanzhiguo/ubuntu_snark:suss /bin/bash```
+3. Exit container without stopping: ctrl+p then ctrl+q. You can use ```docker ps``` check the running container.
