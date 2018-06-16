@@ -13,10 +13,9 @@
 * Compile and install pbc (Pairing-based Cryptography source code)  
 * ```pip3 install charm-crypto```
 * Clone experiment repositories: 
-
-```git clone http://github.com/wanzhiguo/mininero```
-```git clone http://github.com/wanzhiguo/lightning_circuit```
-```git clone http://github.com/wanzhiguo/zksnark-toy```
++ ```git clone http://github.com/wanzhiguo/mininero```
++ ```git clone http://github.com/wanzhiguo/lightning_circuit```
++ ```git clone http://github.com/wanzhiguo/zksnark-toy```
 
 
 ## Windows
