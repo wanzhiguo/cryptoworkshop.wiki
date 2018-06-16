@@ -10,8 +10,8 @@
 
 3. Or install all dependencies by yourself (without downloading the 2GB image):
 * ```sudo apt install python python3 python-pip python3-pip```
-** Compile and install pbc (Pairing-based Cryptography source code)  
-** ```pip3 install charm-crypto```
+* Compile and install pbc (Pairing-based Cryptography source code)  
+* ```pip3 install charm-crypto```
 * Clone experiment repositories: 
 + ```git clone http://github.com/wanzhiguo/mininero```
 + ```git clone http://github.com/wanzhiguo/lightning_circuit```
