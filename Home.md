@@ -39,3 +39,5 @@
 1. Check the image: ```docker images```
 2. Run the image in a container with docker: ```docker run -it wanzhiguo/ubuntu_snark:suss /bin/bash```
 3. Exit container without stopping: ctrl+p then ctrl+q. You can use ```docker ps``` check the running container.
+
+Enter container: ```docker exec -it [Container ID|Name] bash```
