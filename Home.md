@@ -23,11 +23,11 @@
 ## Windows
 1. Install Docker CE for Windows (Require Windows 10 Pro)
 
-2. Or install Virtual Box (and an Ubuntu ISO)
+* Or install Virtual Box (and an Ubuntu ISO)
 
-3. Or install putty and connect to a Ubuntu cloud server (DigitalOcean.com)
+* Or install putty and connect to a Ubuntu cloud server (DigitalOcean.com)
 
-4. Pull image for this workshop from dockerhub
+2. Pull image for this workshop from dockerhub
 
 ```docker pull wanzhiguo/ubuntu_snark:suss```
 
