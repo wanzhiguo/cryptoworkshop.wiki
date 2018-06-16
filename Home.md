@@ -8,6 +8,8 @@
 
 ```docker pull wanzhiguo/ubuntu_snark:suss```
 
+(Permission denied: ```sudo usermod -a -G docker $USER```)
+
 3. Or install all dependencies by yourself (without downloading the 2GB image):
 * ```sudo apt install python python3 python-pip python3-pip```
 * Compile and install pbc (Pairing-based Cryptography source code)  
